@@ -1,0 +1,8 @@
+temp_C,esperada,probabilidad,prediccion,resultado
+15.0,0,0.0,0,OK
+20.0,0,0.0,0,OK
+24.9,0,0.0324,0,OK
+25.0,0,0.3995,0,OK
+25.1,1,0.9297,1,OK
+30.0,1,1.0,1,OK
+40.0,1,1.0,1,OK
